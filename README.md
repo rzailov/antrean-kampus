@@ -1,5 +1,4 @@
 # Layanan Antrean Kampus
-
 ## Deskripsi Aplikasi
 
 Layanan Antrean Kampus merupakan proyek aplikasi
@@ -18,7 +17,7 @@ sehingga proses pelayanan menjadi lebih teratur.
 | 2 | Lisa [Nama Lengkap] | [NIM] | [Username] | Anggota |
 | 3 | Rahmad [Nama Lengkap] | [NIM] | [Username] | Anggota |
 | 4 | Rendi [Nama Lengkap] | [NIM] | [Username] | Anggota |
-| 5 | Taufik [Nama Lengkap] | [NIM] | [Username] | Anggota |
+| 5 | Taufik [MUHAMMAD TAUFIK RIDANI] | [240131079] | [TaufikRidani] | Anggota |
 
 ## Petunjuk Menjalankan
 
