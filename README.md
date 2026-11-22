@@ -13,7 +13,7 @@ sehingga proses pelayanan menjadi lebih teratur.
 
 | No | Nama | NIM | GitHub | Peran |
 |---|---|---|---|---|
-| 1 | Rumaizi [Nama Lengkap] | [NIM] | rzailov | Ketua |
+| 1 | Muhammad Rumaizi Ihsan | 240131181 | rzailov | Ketua |
 | 2 | Lisa [Nama Lengkap] | [NIM] | [Username] | Anggota |
 | 3 | Rahmad [Nama Lengkap] | [NIM] | [Username] | Anggota |
 | 4 | Rendi [Nama Lengkap] | [NIM] | [Username] | Anggota |
