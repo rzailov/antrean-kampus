@@ -1,4 +1,4 @@
-# Layanan Antrean Kampus
+# Layanan Antrean Kampus	
 ## Deskripsi Aplikasi
 
 Layanan Antrean Kampus merupakan proyek aplikasi
@@ -14,7 +14,7 @@ sehingga proses pelayanan menjadi lebih teratur.
 | No | Nama | NIM | GitHub | Peran |
 |---|---|---|---|---|
 | 1 | Muhammad Rumaizi Ihsan | 240131181 | rzailov | Ketua |
-| 2 | Lisa [Nama Lengkap] | [NIM] | [Username] | Anggota |
+| 2 | Lisa Lestari | 240131048 |lisalestarioppo-cyber | Anggota |
 | 3 | Rahmad [Nama Lengkap] | [NIM] | [Username] | Anggota |
 | 4 | Rendi [RENDI ENDRIANO] | [240131101] | [rendyendriano-sudo] | Anggota |
 | 5 | Taufik [MUHAMMAD TAUFIK RIDANI] | [240131079] | [TaufikRidani] | Anggota |
